@@ -17,12 +17,12 @@ module.exports = {
     const { threadID } = event;
 
     const ownerName = config.ADMIN_NAME || config.AI_OWNER || 'Owner';
-    const botName = config.BOTNAME || 'SARDAR RDX BOT';
+    const botName = config.BOTNAME || 'DANIYAL BHATTI BOT';
     const prefix = config.PREFIX || '.';
     const adminID = config.ADMINBOT?.[0] || config.AI_OWNER_UID || null;
 
     const ownerPics = [
-      'https://i.ibb.co/6ckwbv4V/06291e1dc09d.jpg'
+      'https://i.postimg.cc/PfYPvT7k/file-0000000009548211958f0ba401a8d802.png'
     ];
 
     const randomPic = ownerPics[Math.floor(Math.random() * ownerPics.length)];
