@@ -82,7 +82,7 @@ module.exports = {
         `╠══════════════════════╣\n` +
         `${lines}\n` +
         `╚══════════════════════╝\n` +
-        `   👑 𝗦𝗔𝗥𝗗𝗔𝗥 𝗥𝗗𝗫 𝗕𝗢𝗧`;
+        `   👑 DANIYAL BHATTI BOT`;
 
       return send.reply(msg);
     }
